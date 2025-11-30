@@ -46,3 +46,4 @@ This project predicts customer churn for a telecom company using the IBM Telco C
 - Churn prediction is challenging due to class imbalance.
 - Threshold tuning can improve recall for identifying risky customers.
 - See `ML_Project_Report-1.pdf` and `Threshold-Tuning-for-Telco-Customer-Churn-Prediction.pptx` for full results.
+- Threshold tuning can improve recall for identifying risky customers.
